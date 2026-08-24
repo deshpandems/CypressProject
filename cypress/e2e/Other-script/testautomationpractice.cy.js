@@ -27,7 +27,7 @@ it('Filling the form', () => {
     cy.xpath("//input[@id='start-date']").type("2024-06-25")
     cy.xpath("//input[@id='end-date']").type("2026-06-25")
     //file upload
-    cy.xpath("//input[@id='singleFileInput']").selectFile('D:\\CypressProject\\cypress\\fixtures\\Tirupati_to_Parli.pdf')
+    cy.xpath("//input[@id='singleFileInput']").selectFile('C:\\CypressProject\\cypress\\fixtures\\Tirupati_to_Parli.pdf', { force: true })
     cy.xpath("//input[@id='singleFileInput']").click()
   })
 

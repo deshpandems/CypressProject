@@ -19,7 +19,7 @@ describe('Contact Us Form', () => {
         cy.xpath("//textarea[@data-qa='message']").type('Message')
 
         // Upload file
-        cy.xpath("//input[@name='upload_file']").selectFile('D:\\CypressProject\\cypress\\fixtures\\Tirupati_to_Parli.pdf', { force: true })
+        cy.xpath("//input[@name='upload_file']").selectFile('C:\\CypressProject\\Mahesh_Deshpande_9420015521.pdf', { force: true })
 
         // Click 'Submit' button
         cy.xpath("//input[@data-qa='submit-button']").click()
