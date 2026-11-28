@@ -1,4 +1,4 @@
-describe   ('TC01 - Verify a new user can register successfully', () => {
+describe   ('TC01 - Verify user can login successfully with valid credentials', () => {
 
     beforeEach(() => {
         cy.visit('https://www.saucedemo.com/')
